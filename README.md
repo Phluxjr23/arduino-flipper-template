@@ -1,6 +1,6 @@
 # button gpio (flipper zero app)
 
-a small flipper zero app that turns the ok button into a gpio output you can wire into other projects. hold ok to drive pin 2 (pa7) high, release to drop it low. built in reference pages walk you through wiring it up to an arduino and a servo, so you don't need to dig through old chat logs to remember how everything connects.
+a small flipper zero app that turns the ok button into a gpio output you can wire into other projects. hold ok to drive pin 2 (pa7) high, release to drop it low. built in reference pages walk you through wiring it up to an arduino and a servo, so you don't need to dig through old pictures to remember how everything connects.
 
 ## what it does
 
