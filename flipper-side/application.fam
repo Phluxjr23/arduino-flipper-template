@@ -1,0 +1,9 @@
+App(
+    appid="arduino_gpio",
+    name="[GPIO] Arduino",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="button_gpio_app",
+    stack_size=1 * 1024,
+    fap_category="GPIO",
+    fap_icon="button_gpio.png",
+)
